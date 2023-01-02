@@ -1,6 +1,16 @@
-material required:
+DIY PROJECT:
+material requried:
 |1| |ardunio uno|
 |2| |Hc-04 ultrasonic sensor|
 |3|SG 9U ferro motor|
 |4|9v battery and cap 
  |5|some jumper wires|
+
+procedure:
+when hands are placed in the proximity of the sensor, the infrarred energy quickly fluchates. this fluchasion triggersthe pump to achivate and dispence the 
+designated amount of sanitizer  come out.
+
+components:
+
+
+
