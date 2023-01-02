@@ -1,6 +1,6 @@
 material required:
-1: ardunio uno
-2:Hc-04 ultrasonic sensor
-3:SG 9U ferro motor
-4: 9v battery and cap
-5: some jumper wires 
+|1| |ardunio uno|
+|2| |Hc-04 ultrasonic sensor|
+|3|SG 9U ferro motor|
+|4|9v battery and cap 
+ |5|some jumper wires|
