@@ -21,3 +21,22 @@
 <!--EndFragment-->
 </body>
 </html>
+
+
+
+  |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | --
+  | FUNCTIONS |   |   |   |   |  
+1 | Sanitizer dispensing by drop |   |   |   |   |  
+2 | Sanitizer container is refillable |   |   |   |   |  
+3 | Machine should indicate after dispensing |   |   |   |   |  
+4 | Indicating colors are green and red |   |   |   |   |  
+  |   |   |   |   |   |  
+  | PROBLEM DEFINITION 1.2Design a sanitizer dispenser machine should be dispense by drop. The sanitizer container is refillable and machine should indicate after dispense. Indicating colours in dispensing machines are red and green.
+ 
+ 
+ 
+
+<!--EndFragment-->
+</body>
+</html>
