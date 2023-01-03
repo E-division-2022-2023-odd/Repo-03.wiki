@@ -1,3 +1,6 @@
+the automatic sanitizer dispenser is an infrared motion sensor-based dispenser. it is use to dispense  in any alcohol-based sanitizer. it has a touchless operation,which make people fearless and more confident about the sanitization process. it is also known as touch-less or contact-less sanitizer dispence. due to the inbuild motion sensor,it senses the hand motion below the brass nozzle and opens the valve to dispense sanitiizser. as per the set timer,it onlyb allows only 1ml liquid at one time.in the time of world pandemic COVID-19, the automatic hand sanitizer dispenser is an essential product to kill the effect of corona virus.
+
+
 DIY PROJECT:
 material requried:
 |1| |ardunio uno|
