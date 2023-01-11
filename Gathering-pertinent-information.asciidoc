@@ -24,4 +24,7 @@ components:
 
 2:battery- it supplying power,its positive terminal is the canode and its negative terminal is the anode. then it consising of one or more eletrochemical cells with external connections for powering electrical devices . when battery is supplying power,its positive terminal is the cathode and its negative treminal to the anode. when the battery is connected to an exterminal electiral load, a redox rection convert high-energy.histroically the term "battery" specifically referred to a device composed of mutiple cells;the usage has evolved to include device composed of a single cell.
 
-3: sanitizer- it is also known as hand antiseptic, it is liquid or gel form it is used to kill many virues.it is less effective at killing cetrain 
+3: sanitizer- it is also known as hand antiseptic, it is liquid or gel form it is used to kill many virues.
+ 
+4: Sanitizer bottle
+hand sanitizer are essential in adding the liquid for disinfecting our hands regularly.
