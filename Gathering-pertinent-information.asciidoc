@@ -21,7 +21,4 @@ components:
 
 2:battery- it supplying power,its positive terminal is the canode and its negative terminal is the anode. then it consising of one or more eletrochemical cells with external connections for powering electrical devices .
 
-3: sanitizer- it is also known as hand antiseptic, it is liquid or gel form it is used to kill many virues.it is less effective at killing cetrain viruses. 
-
-</body>
-</html>
+3: sanitizer- it is also known as hand antiseptic, it is liquid or gel form it is used to kill many virues.it is less effective at killing cetrain 
