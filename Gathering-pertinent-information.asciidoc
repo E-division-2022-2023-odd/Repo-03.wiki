@@ -28,3 +28,5 @@ components:
  
 4: Sanitizer bottle
 hand sanitizer are essential in adding the liquid for disinfecting our hands regularly.
+
+cost estimations;
