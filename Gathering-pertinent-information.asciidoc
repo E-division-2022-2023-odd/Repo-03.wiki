@@ -2,8 +2,9 @@
 
  
 
-pertinent information
+
 An automated,non contact,alcohol based hand sanitizer,which finds it use in hospital,office,school,work places, malls,and much more.hand sanitization is the most useful way to prvent the spread of diease-causing microorganisms.
+
 DIY PROJECT:
 material requried:
 |1| |ardunio uno|
