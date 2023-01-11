@@ -23,3 +23,5 @@ components:
 
 3: sanitizer- it is also known as hand antiseptic, it is liquid or gel form it is used to kill many virues.it is less effective at killing cetrain viruses. 
 
+</body>
+</html>
