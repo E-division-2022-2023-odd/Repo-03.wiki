@@ -2,7 +2,7 @@
 
  
 
-
+pertinent information
 DIY PROJECT:
 material requried:
 |1| |ardunio uno|
