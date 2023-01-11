@@ -1,6 +1,6 @@
   pertinent information
 
- The automatic sanitizer dispenser is an infrared motion sensor-based dispenser. it is use to dispense  in any alcohol-based sanitizer. it has a touchless operation,which make people fearless and more confident about the sanitization process. it is also known as touch-less or contact-less sanitizer dispencer. due to the inbuild motion sensor,it senses the hand motion below the brass nozzle and opens the valve to dispense sanitiizser. as per the set timer,it only allows only 1ml liquid at one time.in the time of world pandemic COVID-19, the automatic hand sanitizer dispenser is an essential product to kill the effect of corona virus.currently used modern equipment.currently used modern equipment. currently used modern equiment are very complex and expensive.this reaserch paper proposes the idea of fully automated sensor-based controlled sanitizer dispenser.this research paper advocates radically different approches:we aim to fully automate the current technique using alternate components for system,there by reducing the cost of the product.our designed automated of this design is that we could design a number of automated dispenser within a small period of the time using basic compoments in a very fewer budget. here,an ultrasonic sensor senses the hand placed near it, the arduino uno is used as a microcontroller, which senses the distance and the result is the pump running to pump out the hand sanitizer. 
+ 
 
 
 DIY PROJECT:
