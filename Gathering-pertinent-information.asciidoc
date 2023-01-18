@@ -37,6 +37,10 @@ Hand sanitizer are essential in adding the liquid for disinfecting our hands reg
 5: adapter
 An adapter or adaptor is a device that converts attributes of one electrical device or system to those of an otherwise incompatible device or system. some modify attributes,whiles others merely adapt the physical form of one [connector]to another.
 
-cost estimations |--|---|
+cost estimations
+|---||--||----|
 |s.no|items|cost(in RS)|
 |1.|Ardunio uno| |400|
+<!--EndFragment-->
+</body>
+</html>
