@@ -26,7 +26,8 @@ components:
 4: sensors-
  IR sensor for sanitizer dispenser recongnise infrared energy that is produced by an individual body heat. at the point when they place their hands near the sensor, the infrared energy rapidly changes.
 
-2:battery- it supplying power,its positive terminal is the canode and its negative terminal is the anode. then it consising of one or more eletrochemical cells with external connections for powering electrical devices . when battery is supplying power,its positive terminal is the cathode and its negative treminal to the anode. when the battery is connected to an exterminal electiral load, a redox rection convert high-energy.histroically the term "battery" specifically referred to a device composed of mutiple cells;the usage has evolved to include device composed of a single cell.
+2:battery-
+ It supplying power,its positive terminal is the canode and its negative terminal is the anode. then it consising of one or more eletrochemical cells with external connections for powering electrical devices . when battery is supplying power,its positive terminal is the cathode and its negative treminal to the anode. when the battery is connected to an exterminal electiral load, a redox rection convert high-energy.histroically the term "battery" specifically referred to a device composed of mutiple cells;the usage has evolved to include device composed of a single cell.
 
 3: sanitizer
  It is also known as hand antiseptic, it is liquid or gel form it is used to kill many virues.
