@@ -40,18 +40,4 @@ An adapter or adaptor is a device that converts attributes of one electrical dev
 cost estimations
 |---||--||----|
 |s.no|items|cost(in RS)|
-|1.|Ardunio uno| |400|
-
-
-
-
-
-
-
-
-
-
-
-<!--EndFragment-->
-</body>
-</html>
+|1.|Ardunio uno||400|
