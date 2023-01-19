@@ -24,18 +24,11 @@
  
 
 
-<!--EndFragment-->
-</body>
-</html>
+
 Design a sanitizer dispenser machine should be automatic and portable. Sanitizer should be in the form of liquid, it should be user friendly, it should contain LED lights. Sanitizer should be colourless, and it should be operated by switch. and machine should be aesthetic. Should be dispense by drop. The sanitizer container is refillable and machine should indicate after dispense. Indicating colours in dispensing machines are red and green .It should be volume of 2ft*2ft*2ft. The cost of the machine should be less then or equal to Rs: 5000 and weight is 2-4kg, once it charged it should run 20 hours. Sanitizer dispense nearly 400 peoples once it filled. It should detect and hand with range of 7-9cm.
 
-<html>
-<body>
 
-
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
-**PROBLEM DEFINATION 1.1**
+# PROBLEM DEFINATION 1.1
 
   | OBJECTIVES
 -- | --
@@ -48,18 +41,13 @@ Design a sanitizer dispenser machine should be automatic and portable. Sanitizer
 7 | Machine should aesthetic
 8 | automatic machine
 
-<!--EndFragment-->
-</body>
-</html>
+
 
 
 Design a sanitizer dispenser machine should be automatic and portable. Sanitizer should be in the form of liquid, it should be user friendly, it should contain LED lights. sanitizer should be colourless, and it should be operated by switch. and machine should be aesthetic. 
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-**PROBLEM DEFINATION 1.2**
+# PROBLEM DEFINATION 1.2
 
   | FUNCTIONS
 -- | --
@@ -68,15 +56,8 @@ Design a sanitizer dispenser machine should be automatic and portable. Sanitizer
 3 | Machine should indicate after dispensing
 4 | Indicating colors are green and red
 
-<!--EndFragment-->
-</body>
-</html>
 Design a sanitizer dispenser machine should be dispense by drop. The sanitizer container is refillable and machine should indicate after dispense. Indicating colours in dispensing machines are red and green.
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
-**PROBLEM DEFINATION 1.3**
+# PROBLEM DEFINATION 1.3
 
   | CONSTRAINTS
 -- | --
@@ -87,7 +68,5 @@ Design a sanitizer dispenser machine should be dispense by drop. The sanitizer c
 5 | Once the sanitizer filled it will sanitize to nearly 400 peoples
 6 | It will detect the hand with a range of 7-9cm
 
-<!--EndFragment-->
-</body>
-</html>
+
 Design a sanitizer dispenser machine, it should be volume of 2ft*2ft*2ft. The cost of the machine should be less then or equal to Rs:5000 and weight is 2-4kg, once it charged it should run 20 hours. Sanitizer dispense nearly 400 peoples once it filled. It should detect and hand with range of 7-9cm
