@@ -10,11 +10,43 @@
 ## PUGH CHART
 |Sl no| Objectives| Design 1| Design 2| Design 3| Design 4|
 |---|----|----|----|----|----|
-|1| Safety|  ++  |  +  |  +  | Datum  |
-|2| Easy of use| +  | +  |  + + |Datum|
-|3| Portability|   -- | - - |  + |Datum    |
-|4|  Cost |   0 |  ++  |  -|  Datum |
-|5| Use of standard parts|  - | - | - |   Datum |
-|  | Total positive score| 17  |  16 |   12| 0  |
-|   | Total negative score| 2  |3   |6   |  0 |
-|   | Total |   15 | 13   |6   | 0|
+|1| Safety| datum  |  ++ |  + | +  |
+|2| Easy of use| datum | +  |  +  |++|
+|3| Portability|   datum | - - |  -- |+|
+|4|  Cost |   datum|  0  |  ++|  - |
+|5| Use of standard parts|  datum | 
+=
+= | - |   - |
+|  | Total positive score| 0 |  17 |   16| 12  |
+|   | Total negative score| 0  |2   |3 |  6 |
+|   | Total | 0  | 15   |13   | 6|
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+|Design No. | Objective | Score Allocated | Justification for the Score|
+|-- | -- | -- | --|
+|1 | Safety | 0 | 0|
+||Ease of Use | 0 | 0|
+||Portability | 0 | 0|
+| |of Standard Parts | 0 | 0|
+||Cost | 0 | 0|
+|2 | Safety | (++) | it is compact machine|
+||Ease of Use | (+) | dispensing of sanitizer is done smoothly.|
+||Use of Standard Parts | (++) | quality material used.|
+||Cost | 0 | due to  high quality material cost is high.|
+|3 | Safety | (+) | droplet can harm the eyes.|
+||Ease of Use | (+) | there no difficult mechanism.|
+||Portability | (--) | it does have stand or handle to move.|
+||Use of Standard Parts | (-) | no high quality material used.|
+||Cost | (++) | material  cost is very less.|
+4 | Safety | (+) | It is works on electricity|
+||Ease of Use | (++) | Due to smaller in size |
+||Portability | (+) | The machine is small then it should be portable|
+||Use of Standard Parts | (-) | There is no use of high quality material|
+||Cost | (-) | Cost is high|
+
+<!--EndFragment-->
+</body>
+</html>
