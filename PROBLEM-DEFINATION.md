@@ -31,3 +31,22 @@
 </body>
 </html>
 Design a sanitizer dispenser machine should be automatic and portable. Sanitizer should be in the form of liquid, it should be user friendly, it should contain LED lights. Sanitizer should be colourless, and it should be operated by switch. and machine should be aesthetic. Should be dispense by drop. The sanitizer container is refillable and machine should indicate after dispense. Indicating colours in dispensing machines are red and green .It should be volume of 2ft*2ft*2ft. The cost of the machine should be less then or equal to Rs: 5000 and weight is 2-4kg, once it charged it should run 20 hours. Sanitizer dispense nearly 400 peoples once it filled. It should detect and hand with range of 7-9cm.
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+  | OBJECTIVES
+-- | --
+1 | Machine should be portable
+2 | Sanitizer is in the form of liquid
+3 | LED system machine
+4 | Machine should user friendly
+5 | Colourless sanitizer
+6 | Operating by switch
+7 | Machine should aesthetic
+8 | automatic machine
+
+<!--EndFragment-->
+</body>
+</html>
