@@ -1,13 +1,1 @@
-|Objectives|Weights|
-|-----|-----|
-|Safety|5|
-
-
-
-
-Objectives	Weights
-Safety	5
-Easy to use	3
-Portability	1
-Use of standard parts	2
-Cost	4
+Safety
