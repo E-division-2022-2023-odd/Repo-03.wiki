@@ -21,10 +21,6 @@
 |   | Total negative score| 0  |2   |3 |  6 |
 |   | Total | 0  | 15   |13   | 6|
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
 |Design No. | Objective | Score Allocated | Justification for the Score|
 |-- | -- | -- | --|
 |1 | Safety | 0 | 0|
@@ -46,6 +42,7 @@
 ||Portability | (+) | The machine is small then it should be portable|
 ||Use of Standard Parts | (-) | There is no use of high quality material|
 ||Cost | (-) | Cost is high|
+# SELECTED CONCEPT
 
 ![IMG-20230119-WA0025](https://user-images.githubusercontent.com/120378992/213487315-ea25984c-43d9-4df5-b91e-2bf3fe4d0712.jpg)
 
