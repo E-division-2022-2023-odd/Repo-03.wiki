@@ -85,3 +85,4 @@ Design a sanitizer dispenser machine should be dispense by drop. The sanitizer c
 <!--EndFragment-->
 </body>
 </html>
+Design a sanitizer dispenser machine, it should be volume of 2ft*2ft*2ft. The cost of the machine should be less then or equal to Rs:5000 and weight is 2-4kg, once it charged it should run 20 hours. Sanitizer dispense nearly 400 peoples once it filled. It should detect and hand with range of 7-9cm
