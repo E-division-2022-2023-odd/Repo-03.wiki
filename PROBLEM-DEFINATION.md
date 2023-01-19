@@ -34,7 +34,11 @@ Design a sanitizer dispenser machine should be automatic and portable. Sanitizer
 
 <html>
 <body>
+
+
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+**PROBLEM DEFINATION 1.1**
 
   | OBJECTIVES
 -- | --
@@ -58,6 +62,8 @@ Design a sanitizer dispenser machine should be automatic and portable. Sanitizer
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
+**PROBLEM DEFINATION 1.2**
+
   | FUNCTIONS
 -- | --
 1 | Sanitizer dispensing by drop
@@ -72,6 +78,8 @@ Design a sanitizer dispenser machine should be dispense by drop. The sanitizer c
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+**PROBLEM DEFINATION 1.3**
 
   | CONSTRAINTS
 -- | --
