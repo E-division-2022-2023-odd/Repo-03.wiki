@@ -53,3 +53,18 @@ Design a sanitizer dispenser machine should be automatic and portable. Sanitizer
 
 
 Design a sanitizer dispenser machine should be automatic and portable. Sanitizer should be in the form of liquid, it should be user friendly, it should contain LED lights. sanitizer should be colourless, and it should be operated by switch. and machine should be aesthetic. 
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+  | FUNCTIONS
+-- | --
+1 | Sanitizer dispensing by drop
+2 | Sanitizer container is refillable
+3 | Machine should indicate after dispensing
+4 | Indicating colors are green and red
+
+<!--EndFragment-->
+</body>
+</html>
