@@ -22,9 +22,12 @@
 16 | How many people can sanitize their hands onces it filled? | Nearly 400 people |   |   | Yes
 17 | Which type of indicator do you want? | Red and green colour |   | Yes |  
 18 | Mode of operating the machine? | Switch | Yes |   |  
-19 | should the machine be asthetic? | Yes | Yes |   |  
+19 | should the machine be asthetic? | Yes | Yes |   | 
+
+ 
 
 
 <!--EndFragment-->
 </body>
 </html>
+Design a sanitizer dispenser machine should be automatic and portable. Sanitizer should be in the form of liquid, it should be user friendly, it should contain LED lights. Sanitizer should be colourless, and it should be operated by switch. and machine should be aesthetic. Should be dispense by drop. The sanitizer container is refillable and machine should indicate after dispense. Indicating colours in dispensing machines are red and green .It should be volume of 2ft*2ft*2ft. The cost of the machine should be less then or equal to Rs: 5000 and weight is 2-4kg, once it charged it should run 20 hours. Sanitizer dispense nearly 400 peoples once it filled. It should detect and hand with range of 7-9cm.
