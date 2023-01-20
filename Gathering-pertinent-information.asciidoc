@@ -27,7 +27,7 @@ Components:
  High-frequency sound waves reflect from boundaries to produce distinct echo patterns.ultrasonic sensors work by sending out a sound wave at a frequency above the range of human hearing.the sensor determines the distance to a target by measuring time lapses between the sending and receiving of the ultrasonic pulse. the working principle of this module is simple.it sends an ultrasonic pulse out at 40khz which travels through the air and if there is an obstacle or object, it will bounce back to the sensor. by calculating the travel time and the speed of sound, the distance can be calculated. the transducer of the sensor acts as a microphone to receive the echo. 
 
 3) stepper motor:
-A stepper motor,also known as step motor or stepping motor,is a brushless DC electric motor that divides a full roatation into a number of equal steps.
+A stepper motor,also known as step motor or stepping motor,is a brushless DC electric motor that divides a full roatation into a number of equal steps.the motor's position can be commanded to move
 
 4) Sanitizer:
  It is also known as hand antiseptic, it is liquid or gel form it is used to kill many viruses.
