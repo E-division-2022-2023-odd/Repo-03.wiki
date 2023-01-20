@@ -22,11 +22,12 @@ Components:
 
 
 
-2) Sensors:
- IR sensor for sanitizer dispenser recognize infrared energy that is produced by an individual body heat. at the point when they place their hands near the sensor, the infrared energy rapidly changes.
+2) ultrasonic Sensor:
+ An ultrasonic sensor uses a transducer to send and receive ultrasonic pulses that relay back information about an object's proximity.
 
-3) Battery:
- It supplying power,its positive terminal is the cathode and its negative terminal is the anode. then it consisting of one or more electro-chemical cells with external connections for powering electrical devices . when battery is supplying power,its positive terminal is the cathode and its negative terminal to the anode. when the battery is connected to an external electrical load, a redox reaction convert high-energy.historically the term "battery" specifically referred to a device composed of multiple cells;the usage has evolved to include device composed of a single cell.
+ High-frequency sound waves reflect from boundaries to produce distinct echo patterns.ultrasonic sensors work by sending out a sound wave at a frequency above the range of human hearing.the sensor determines the distance to a target by measuring time lapses between the sending and receiving of the ultrasonic pulse. the working principle of this module is simple.it sends an ultrasonic pulse out at 40khz which travels through the air and if there is an obstacle or object, it will bounce back to the sensor. by calculating the travel time and the speed of sound, the distance can be calculated. the transducer of the sensor acts as a microphone to receive the echo. 
+
+
 
 4) Sanitizer:
  It is also known as hand antiseptic, it is liquid or gel form it is used to kill many viruses.
