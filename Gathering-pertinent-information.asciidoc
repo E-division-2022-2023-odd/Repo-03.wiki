@@ -29,6 +29,10 @@ Components:
 3) stepper motor:
 A stepper motor,also known as step motor or stepping motor,is a brushless DC electric motor that divides a full rotation into a number of equal steps.the motor's position can be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller),as long as the motor is correctly sized to the application in respect to torque and speed. 
 animation of a simplified stepper motor turned on, attracting the nearest teeth of the gear-shaped iron rotor.with the teeth aligned to electromagnet 1,they will be slightly offset from right electromagnet(2).
+frame 2: the top electromagnet(1) is turned off,and the right electromagnet(2) is energized, pulling the teeth into aligment with it. this results in a rotation of 3.6 degree in the example.
+frame 3: the bottom electromagnet(3) is energized:another 3.6 degree rotation occurs.
+frame 4:the left electromagnet (4) is energized, rotating again by 3.6 degree. when the top electromagnet (1) is again enabled,the rotor will have rotated by one tooth
+position; since there are 25 teeth,it will take 100 steps to make a full rotation in this example.
 
 4) Sanitizer:
  It is also known as hand antiseptic, it is liquid or gel form it is used to kill many viruses.
