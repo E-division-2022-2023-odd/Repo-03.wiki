@@ -47,3 +47,9 @@ Cost estimations
 |---||--||----|
 |s.no|items|cost(in RS)|**++++**
 |1.|Arduino uno||400|
+|2.| stepper motor |600|
+|3.|jumper wires| |30|
+|4.| ultrasonic sensor|150|
+|5.|led||10|
+|6.|sanitizer bottle||400|
+|7.|adapter|200|
