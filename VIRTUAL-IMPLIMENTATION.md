@@ -26,5 +26,18 @@
 
 ![sgh](https://user-images.githubusercontent.com/120378992/216046321-d380491b-da46-4ea2-a2eb-6c9c72047546.jpg)
 
+|SI NO|Parts Name|Amount|Quantity|
+|----|------|-------|-----|
+|01|
+|02|
+|03|
+|04|
+|05|
+|06|
+|07|
+|08|
+|09|
+|10|
+
 
 
