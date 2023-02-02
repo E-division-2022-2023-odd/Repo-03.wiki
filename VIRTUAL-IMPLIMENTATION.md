@@ -28,8 +28,8 @@
 
 |SI NO|Parts Name|Amount|Quantity|
 |----|------|-------|-----|
-|01||foam|-----||4|
-|02||saintizer bottle||------||1|
+|01| |foam| |-----|      |4|
+|02| |saintizer bottle| |------||1|
 |03||
 |04|
 |05|
